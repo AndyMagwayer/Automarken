@@ -1,24 +1,10 @@
 # Automarken
 
-This project is a collection of different car brands and their logos. It provides a comprehensive list of popular car manufacturers and their respective logos.
+## What this repository runs
 
-## Features
+Open [index.html](index.html) to browse German-language sections such as **Audi**, **BMW**, **Ford** and **VW**. The entries link to vehicle pages on mobile.de. [main.css](main.css) controls the presentation.
 
-- Contains a wide range of car brands
-- Each brand includes its official logo
-- Easy to navigate and search for specific car brands
-
-## Installation
-
-To use this project, follow these steps:
-
-1. Clone the repository: `git clone https://github.com/AndyMagwayer/Automarken.git`
-2. Open the project in your preferred code editor
-3. Access the `index.html` file to view the collection of car brands and logos
-
-## Usage
-
-Navigate through the list of car brands and their logos to find the desired information. You can use the search functionality to quickly find a specific car brand.
+This is a static link directory. It does not have an in-page search, an inventory database or a local collection of official logos.
 
 ## Contributing
 
