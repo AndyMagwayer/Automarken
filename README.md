@@ -1,3 +1,9 @@
+## Check long catalogue labels
+
+The page contains a German vehicle catalogue with brand headings such as Audi, BMW and Ford. When changing the catalogue layout, test the opening heading at a narrow viewport; it is much longer than the brand labels and is the first wrapping case to check.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css).
+
 # Automarken
 
 This project is a collection of different car brands and their logos. It provides a comprehensive list of popular car manufacturers and their respective logos.
