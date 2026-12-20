@@ -70,3 +70,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Catalogue links leave the demo
+
+The model links in [index.html](index.html) point to external Mobile.de catalogue pages rather than local detail routes. When adding a model, verify both its visible name and destination URL; updating a label alone does not change where it sends readers.
