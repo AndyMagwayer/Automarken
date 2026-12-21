@@ -70,3 +70,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Mark the catalogue’s language
+
+The headings and model list in [index.html](index.html) are German. If embedding the catalogue in another language’s site, keep that section marked as German so assistive technology pronounces its text correctly.
