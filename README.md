@@ -70,3 +70,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Keep headings separate from lists
+
+The Audi and BMW sections in [index.html](index.html) place their `ul.car-model` elements inside heading elements and put the brand heading directly inside the list. The intended structure is a brand heading followed by a list of model links. Preserve that semantic grouping when restyling the catalogue; a `ul` should contain list items rather than an extra heading.
