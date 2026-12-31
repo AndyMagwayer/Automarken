@@ -70,3 +70,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Check the Mercedes model destinations individually
+
+In the Mercedes-Benz list in [index.html](index.html), the visible `Mercedes C-Klasse` and `Mercedes CLA` links both use the same `/auto/mercedes/c-klasse/serie/` destination. This is a source-level duplicate, not a verified live redirect. Before publishing the directory, check the intended CLA catalogue address and correct only the mismatched link; do not assume that two different model names necessarily lead to separate pages.
