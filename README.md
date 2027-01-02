@@ -70,3 +70,8 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+
+## Check link focus independently of hover
+
+The links in both catalogue groups have no underline by default, while [main.css](main.css) restores an underline and changes text color on hover only. Native browser keyboard focus may still show an outline, but it does not receive the same custom styling. Tab through each brand and the lower link groups without touching the mouse. Preserve a visible focus outline and give `:focus-visible` an explicit treatment when adapting the design, so selected links remain identifiable without relying on hover.
